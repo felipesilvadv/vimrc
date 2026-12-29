@@ -10,6 +10,9 @@
 !.tmux.conf.local
 !Brewfile
 !.spaceshiprc.zsh
+!*.config*
+!*.config/*tmux*
+!.config/tmux/tmux.conf.local
 .vim/plugged/*
 .vim/.netrwhist
 
