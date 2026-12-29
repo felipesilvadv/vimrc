@@ -9,6 +9,7 @@
 !*.install/*.sh
 !.tmux.conf.local
 !Brewfile
+!.spaceshiprc.zsh
 .vim/plugged/*
 .vim/.netrwhist
 
